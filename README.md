@@ -6,7 +6,7 @@ bearBNB, in Japan..... coming soon
 
 reach out to me at: amir@silvrllc.com for further inquiries
 
-in the meantime, I'm building out Business Banking @[Fasset](https://fasset.com), and Digital Privacy Products @[Boycat](https://boycat.io).
+in the meantime, I'm handling Business Banking Ops Engineering  @[Fasset](https://fasset.com), and Digital Privacy Products @[Boycat](https://boycat.io).
 
 I also build random stuff I find useful, on my personal website [amirrr.io](https://amirrr.io)
 
